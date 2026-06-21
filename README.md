@@ -1,4 +1,6 @@
 # Space_invaders
+This project is based on: https://github.com/EliavShbt/Space_invaders
+
 ## Table of contents
 * [General info](#general-info)
 * [Setup](#setup)
